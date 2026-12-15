@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0d12">
+<meta name="description" content="3D / 渲染行业英文词，1204 张卡：语境钩子、例句搭配词根、间隔复习、拼写、测验、记忆曲线。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="英文闯关">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>英文闯关 · WordQuest</title>
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="banner" id="storageBanner" hidden>
+  <b>这台设备存不了进度</b>
+  <span>浏览器把本地存储关掉了（无痕模式或隐私设置）。现在学的记录关掉页面就没了，请用「我的 → 导出数据」另存一份。</span>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">WQ</span>
+    <div class="brand-text">
+      <b>英文闯关</b>
+      <span id="brandSub">3D 行业词 · 1204 张</span>
+    </div>
+  </div>
+  <div class="topmeta">
+    <span class="chip" id="chipStreak">0 天</span>
+    <span class="chip chip-lv" id="chipLv">Lv.1</span>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="主导航"></nav>
+
+<main id="view" class="view"></main>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="terms.js"></script>
+<script src="ctx.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
